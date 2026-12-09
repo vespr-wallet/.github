@@ -42,11 +42,15 @@ Forget JavaScript hacks—build actual native dApps.
 
 ## Open Source Dart/Flutter SDKs (Cardano)
 
-We maintain the only real Cardano mobile stack.  
-Forget JavaScript hacks—build actual native dApps.
-
 - [Cardano Flutter/Dart Types SDK (MIT)](https://github.com/vespr-wallet/cardano_dart_types)
 - [Cardano Flutter/Dart SDK (MIT)](https://github.com/vespr-wallet/cardano_dart_sdk)
+- [WalletConnect for Cardano: CIP-30 over WalletConnect v2, Flutter SDK (MIT)](https://github.com/vespr-wallet/wallet_connect_cardano)
+
+---
+
+## Developer Tools
+
+- [Cardano MCP Server: query the Cardano network from AI agents (MIT)](https://github.com/vespr-wallet/cardano_mcp)
 
 ---
 
