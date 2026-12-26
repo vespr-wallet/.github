@@ -14,7 +14,7 @@ Welcome to the official GitHub for **VESPR Wallet**, the secure, user-focused ga
 VESPR Wallet is a non-custodial Cardano wallet built for performance, security, and usability.  
 We put users in control—no custodial risk, no compromises.
 
-Available on iOS, Android, and Chrome/Brave/Edge Extension. Trusted by tens of thousands. Used for over half of Cardano’s daily user activity.
+Available on iOS, Android, and Chrome/Brave/Edge Extension. 150,000+ downloads. Trusted by tens of thousands. Used for over half of Cardano’s daily user activity.
 
 Download [HERE](https://vespr.xyz/redirect) for:
 
